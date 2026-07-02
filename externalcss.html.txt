@@ -3,6 +3,6 @@
 <link rel="Stylesheet" href="demo.css">
 </head>
 <body>
-<h1>This is just for learning CSS</h1>    
+<h1>This is just for learning CSS and html</h1>    
 </body>
 </html>       
